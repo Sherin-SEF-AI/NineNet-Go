@@ -2,6 +2,8 @@
 
 AlphaZero-style 9x9 Go engine with wxPython desktop UI, MCTS search, and PyTorch policy/value network. Play human vs AI, AI vs AI, review games, visualize policy heatmaps, territory overlays, score/value history, and export analyses.
 
+![ninenet-go](https://github.com/user-attachments/assets/73c27427-0741-40ee-9714-6bcd4e521273)
+
 ## Key Features
 - 9x9 Go engine with komi, ko, suicide checks, and territory scoring
 - AlphaZero-like CNN + MCTS (configurable simulations, CUDA if available)
